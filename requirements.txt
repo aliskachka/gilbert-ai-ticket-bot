@@ -1,0 +1,3 @@
+openai              #allows python to communicate to model (API client)
+python-dotenv       #loads .env safely
+pydantic            #defines the shape/schema of output and validates it. This stops it from returning random formats and foces consistency.

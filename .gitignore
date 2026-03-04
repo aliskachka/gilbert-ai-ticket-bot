@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Node
+node_modules/
